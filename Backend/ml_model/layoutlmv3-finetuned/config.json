@@ -1,0 +1,43 @@
+{
+  "_name_or_path": "microsoft/layoutlmv3-base",
+  "architectures": [
+    "LayoutLMv3ForTokenClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "coordinate_size": 128,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "id2label": {
+    "0": "O",
+    "1": "B-VENDOR",
+    "2": "I-VENDOR",
+    "3": "B-DATE",
+    "4": "B-TOTAL"
+  },
+  "label2id": {
+    "B-DATE": 3,
+    "B-TOTAL": 4,
+    "B-VENDOR": 1,
+    "I-VENDOR": 2,
+    "O": 0
+  },
+  "layer_norm_eps": 1e-05,
+  "max_2d_position_embeddings": 1024,
+  "max_position_embeddings": 514,
+  "model_type": "layoutlmv3",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "shape_size": 128,
+  "text_config": {
+    "model_type": "roberta"
+  },
+  "torch_dtype": "float32",
+  "transformers_version": "4.21.1",
+  "type_vocab_size": 1,
+  "vocab_size": 50265
+}

@@ -1,0 +1,101 @@
+vendor,description,amount,category
+Uber,Cab Ride,450,Travel
+Swiggy,Lunch Order,700,Food
+Amazon,Office Supplies,3200,Office Expense
+Flipkart,Electronics Purchase,2100,Office Expense
+Apollo Pharmacy,Medicine Purchase,950,Medical
+Taj Hotel,Hotel Stay,6800,Travel
+Airtel,Internet Bill,1499,Utilities
+Electricity Board,Monthly Electricity Bill,2300,Utilities
+Dominos,Team Lunch,780,Food
+Reliance Digital,Office Equipment,5400,Office Expense
+Lenovo Store,Laptop Purchase,72000,Office Expense
+Zomato,Dinner Order,650,Food
+SBI Credit Card,Business Payment,12500,Finance
+Infosys Services,Software Service,15000,IT
+AWS,Cloud Hosting,3500,IT
+Google Workspace,Subscription Payment,1200,IT
+Uber Eats,Food Delivery,500,Food
+IRCTC,Train Ticket,900,Travel
+Makemytrip,Flight Booking,8500,Travel
+MedPlus,Medical Expense,1100,Medical
+Uber,Cab Ride,450,Travel
+Swiggy,Lunch Order,700,Food
+Amazon,Office Supplies,3200,Office Expense
+Flipkart,Electronics Purchase,2100,Office Expense
+Apollo Pharmacy,Medicine Purchase,950,Medical
+Taj Hotel,Hotel Stay,6800,Travel
+Airtel,Internet Bill,1499,Utilities
+Electricity Board,Monthly Electricity Bill,2300,Utilities
+Dominos,Team Lunch,780,Food
+Reliance Digital,Office Equipment,5400,Office Expense
+Lenovo Store,Laptop Purchase,72000,Office Expense
+Zomato,Dinner Order,650,Food
+SBI Credit Card,Business Payment,12500,Finance
+Infosys Services,Software Service,15000,IT
+AWS,Cloud Hosting,3500,IT
+Google Workspace,Subscription Payment,1200,IT
+Uber Eats,Food Delivery,500,Food
+IRCTC,Train Ticket,900,Travel
+Makemytrip,Flight Booking,8500,Travel
+MedPlus,Medical Expense,1100,Medical
+Ola,Cab Ride,380,Travel
+Uber,Airport Ride,950,Travel
+IRCTC,Train Booking,1200,Travel
+Makemytrip,Flight Booking,9200,Travel
+RedBus,Bus Ticket,700,Travel
+Goibibo,Hotel Booking,4200,Travel
+Cleartrip,Flight Reservation,7800,Travel
+SpiceJet,Air Ticket,6500,Travel
+IndiGo,Flight Booking,8900,Travel
+Air India,Business Flight,12500,Travel
+Treebo Hotel,Hotel Stay,3400,Travel
+OYO Rooms,Business Accommodation,2800,Travel
+FabHotels,Conference Stay,4500,Travel
+Booking.com,Hotel Reservation,5100,Travel
+Yatra,Flight Booking,7600,Travel
+RailYatri,Train Ticket,650,Travel
+Abhibus,Bus Travel,550,Travel
+KSRTC,Bus Reservation,430,Travel
+Rapido,Bike Ride,150,Travel
+Uber,City Travel,300,Travel
+Ola,Office Commute,250,Travel
+Swiggy,Breakfast Order,320,Food
+Zomato,Client Dinner,1200,Food
+Dominos,Pizza Order,650,Food
+Pizza Hut,Team Dinner,980,Food
+KFC,Lunch Meeting,720,Food
+McDonalds,Snacks Order,450,Food
+Subway,Office Lunch,390,Food
+Burger King,Dinner Expense,510,Food
+Starbucks,Coffee Meeting,850,Food
+Cafe Coffee Day,Team Coffee,620,Food
+Apollo Pharmacy,Medicine Bill,870,Medical
+MedPlus,Health Expense,950,Medical
+Apollo Hospital,Doctor Consultation,1500,Medical
+Yashoda Hospital,Medical Checkup,3200,Medical
+Airtel,WiFi Bill,999,Utilities
+Jio Fiber,Internet Bill,1199,Utilities
+BSNL,Broadband Payment,850,Utilities
+Electricity Board,Power Bill,2700,Utilities
+Hyderabad Water Works,Water Bill,650,Utilities
+Amazon,Printer Purchase,4500,Office Expense
+Flipkart,Office Chair,3800,Office Expense
+Croma,Monitor Purchase,12500,Office Expense
+Reliance Digital,Keyboard and Mouse,2200,Office Expense
+Lenovo Store,Desktop Upgrade,35000,Office Expense
+HP Store,Printer Purchase,8900,Office Expense
+Dell Store,Laptop Repair,4500,Office Expense
+Infosys Services,Cloud Support,18000,IT
+TCS Services,Software Development,22000,IT
+AWS,Server Hosting,5500,IT
+Azure,Cloud Subscription,6200,IT
+Google Workspace,Business Email Service,1500,IT
+Zoho,CRM Subscription,2100,IT
+Adobe,Software License,3200,IT
+SBI Credit Card,Vendor Payment,18000,Finance
+HDFC Bank,Loan EMI,12000,Finance
+ICICI Bank,Credit Card Bill,9500,Finance
+Axis Bank,Business Loan EMI,14500,Finance
+Paytm,Business Settlement,5000,Finance
+PhonePe,Vendor Settlement,4200,Finance
